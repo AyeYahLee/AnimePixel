@@ -19,4 +19,4 @@ IMPORTANT:
 Results and performance may vary depending on executor compatibility and server conditions.
 ]]
 
-loadstring(game:HttpGet("https://cdn.sourceb.in/bins/VPuCq0zEHC/0"))()
+loadstring(game:HttpGet("https://cdn.sourceb.in/bins/5dlLhKdopr/0"))()
